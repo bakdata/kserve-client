@@ -1,5 +1,5 @@
 [versions]
-bakdata-plugins = "2.2.1"
+bakdata-plugins = "2.2.2"
 okhttp = "5.5.1"
 junit = "6.1.3"
 
